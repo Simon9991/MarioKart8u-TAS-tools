@@ -11,14 +11,14 @@ body:
     attributes:
       label: Cemu TAS version
       description: From Help > About Cemu TAS, including the commit hash.
-      placeholder: 0.2.0-dev-alpha.9+abc1234
+      placeholder: 0.3.0-alpha.1+abc1234
     validations:
       required: true
   - type: input
     id: game
     attributes:
       label: Game region, title ID and installed update
-      placeholder: EUR, 000500001010ED00, v64 with DLC
+      placeholder: EUR, 000500001010ED00, v81 with DLC
     validations:
       required: true
   - type: input

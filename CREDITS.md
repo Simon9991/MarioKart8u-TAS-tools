@@ -1,13 +1,11 @@
-# Credits — Cemu TAS
+# Credits
 
-**Cemu TAS tools — Lead developer: Simon BERNABEU.**
+**MarioKart8u - TAS tools: lead developer Simon BERNABEU.**
 
-The TAS-specific features in this fork include experimental Mario Kart 8 savestates, frame advance, controller-input tools, read-only telemetry, TAS projects and related user interfaces. The lead developer attribution for the TAS tooling is retained in this document and in **Help > About Cemu TAS**.
+The TAS features of this fork (Mario Kart 8 savestates, frame advance, TAS input, input recording and replay, telemetry and their user interface) are credited to the lead developer here and in **Help > About Cemu TAS**.
 
-## Original emulator and other contributors
+## Cemu and other contributors
 
-Cemu TAS is an **unofficial derivative of Cemu**. Original Cemu authors: **Exzap and Petergov**. Cemu's original contributors, library authors, and other upstream rightsholders retain their respective credits and notices. No exclusive authorship of the underlying emulator or third-party libraries is claimed here.
+This project is built on an **unofficial fork of [Cemu](https://github.com/cemu-project/Cemu)**, originally created by **Exzap and Petergov**. Cemu's contributors, library authors and other upstream rightsholders keep their credits and notices. No authorship of the emulator or of third-party libraries is claimed here.
 
-See `NOTICE.md`, `LICENSE.txt`, the original project at https://github.com/cemu-project/Cemu, and the relevant third-party license notices.
-
-The software is provided for experimental, offline Mario Kart 8 TAS work. Development credits do not imply a guarantee of stability or prevent modified copies; they record attribution for this version of the fork.
+See [NOTICE.md](NOTICE.md), [LICENSE.txt](LICENSE.txt) and the third-party notices in the `licenses` folder of the release ZIP.
