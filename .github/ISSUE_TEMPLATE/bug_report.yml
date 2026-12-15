@@ -1,0 +1,63 @@
+name: Bug report
+description: Report a crash, a failed savestate, wrong telemetry or another problem
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Never attach game files, keys, console data, Wii U saves or savestates. Check logs for personal information before posting them.
+  - type: input
+    id: version
+    attributes:
+      label: Cemu TAS version
+      description: From Help > About Cemu TAS, including the commit hash.
+      placeholder: 0.2.0-dev-alpha.9+abc1234
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Game region, title ID and installed update
+      placeholder: EUR, 000500001010ED00, v64 with DLC
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Windows version, GPU and driver version
+      placeholder: Windows 11 24H2, NVIDIA RTX 3070, 566.36
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Savestates
+        - Pause and frame step
+        - TAS input or recording
+        - Telemetry
+        - Crash or freeze
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Start from a fresh launch of the emulator.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what you expected
+      description: For savestates, give the slot, whether you pressed F5 or F9, whether it was the same Time Trial, and the full rejection message.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant log lines
+      description: From log.txt. Remove personal information first.
+      render: text
