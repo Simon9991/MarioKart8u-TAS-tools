@@ -2,6 +2,10 @@
 
 [日本語](CHANGELOG.ja.md)
 
+## 0.3.0-alpha.2
+
+Packaging fix for 0.3.0-alpha.1, with the same features: the release ZIP now includes `README.md`, `README.ja.md` and `USER_GUIDE.ja.md`, which were missing.
+
 ## 0.3.0-alpha.1
 
 First public alpha of MarioKart8u - TAS tools. Read [KNOWN_LIMITATIONS.md](https://github.com/Simon9991/MarioKart8u-TAS-tools/blob/main/KNOWN_LIMITATIONS.md) before using savestates.

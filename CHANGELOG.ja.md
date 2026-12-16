@@ -2,6 +2,10 @@
 
 [English](CHANGELOG.md)
 
+## 0.3.0-alpha.2
+
+0.3.0-alpha.1 のパッケージ修正版で、機能は同じです。リリース ZIP に、入っていなかった `README.md`、`README.ja.md`、`USER_GUIDE.ja.md` が含まれるようになりました。
+
 ## 0.3.0-alpha.1
 
 MarioKart8u - TAS tools の最初の公開アルファ版です。セーブステートを使う前に [KNOWN_LIMITATIONS.ja.md](https://github.com/Simon9991/MarioKart8u-TAS-tools/blob/main/KNOWN_LIMITATIONS.ja.md) をお読みください。
