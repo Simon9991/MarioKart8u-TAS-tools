@@ -26,15 +26,17 @@ Select **Vulkan** in the graphics settings: savestates do not work with OpenGL. 
 
 ## 6. Disable every graphic pack (savestate safety)
 
-Turn off **all graphic packs**, including resolution, performance and mod packs, before using savestates. Packs can change game code or GPU resources and make a capture or restore fail.
+Turn off **all graphic packs**, including resolution, performance and mod packs and the included **Time Trial Ghost Library**, before using savestates, then restart the game. Packs can change game code or GPU resources and make a capture or restore fail. Recording from launch refuses to start while any pack is active.
 
 ## 7. Online play is disabled (by design)
 
-Mario Kart 8 online features are disabled: no matchmaking, leaderboards or ghost downloads. Compatible ghost files you obtained legitimately can be installed manually into the game's save folder under `mlc01`; copying a file into the `mlc01` root is not enough.
+Mario Kart 8 online features are disabled: no matchmaking, leaderboards or ghost downloads. Ghost files you obtained legitimately can be added with **TAS > Import Time Trial ghosts...**; the game shows them while the ghost library pack is enabled (see the user guide).
 
 ## 8. Check the installed update and DLC (compatibility)
 
-Recommended setup: the European version with **update v81** and the DLC installed. Telemetry is fully supported on European v81; European v64 and the US version without updates (v1) are also recognized but less tested, and other updates show telemetry as unsupported.
+Recommended setup: the European version with **update v81** and the DLC installed. Telemetry is fully supported on European v81; European v64 and the US version with update v81 or without updates (v1) are also recognized but less tested, and other updates show telemetry as unsupported.
+
+The Time Trial ghost library works on European and US v81 only, and has been tested in game on European v81 only. Recording from launch works on European v81 only.
 
 Check the installed update in the emulator's game list: the **Version** column shows it (for example v81), and the **DLC** column shows installed DLC. Use only copies of the game and its add-on content that you own.
 

@@ -2,7 +2,7 @@
 
 [日本語](README.ja.md)
 
-Tools for offline Mario Kart 8 tool-assisted experiments on Windows, built on an unofficial fork of the [Cemu](https://github.com/cemu-project/Cemu) Wii U emulator: pause and single-frame step, savestates, held TAS inputs, input recording and replay, and read-only race telemetry. Inside the app, the emulator still calls itself Cemu TAS.
+Tools for offline Mario Kart 8 tool-assisted experiments on Windows, built on an unofficial fork of the [Cemu](https://github.com/cemu-project/Cemu) Wii U emulator: pause and single-frame step, savestates, held TAS inputs, input recording and replay, read-only race telemetry, an on-screen input and speed display, and a Time Trial ghost library to watch or race up to six recordings together. Inside the app, the emulator still calls itself Cemu TAS.
 
 The fork's source code is not published here. If you would like to see any of it, open an issue to ask and it can be shared with you privately.
 
@@ -23,13 +23,13 @@ Extract the ZIP to its own folder and run `MK8u-TAS.exe`.
 - Windows x64.
 - Vulkan. OpenGL is not supported for savestates. Only NVIDIA GPUs have been tested.
 - Your own European or US retail copy of Mario Kart 8. Recommended: the European version with update v81 and the DLC installed. Japanese and kiosk/demo versions are blocked.
-- All graphic packs disabled while using savestates.
+- All graphic packs disabled while using savestates, including the included ghost library pack.
 
 Online play is disabled.
 
 ## Documentation
 
-- [USER_GUIDE.md](USER_GUIDE.md): first steps, hotkeys, savestates, TAS input, recording and telemetry.
+- [USER_GUIDE.md](USER_GUIDE.md): first steps, hotkeys, savestates, TAS input, recording, telemetry, the on-screen display and the ghost library.
 - [KNOWN_LIMITATIONS.md](KNOWN_LIMITATIONS.md): read this before using savestates.
 - [CHANGELOG.md](CHANGELOG.md): what changed in each release.
 
