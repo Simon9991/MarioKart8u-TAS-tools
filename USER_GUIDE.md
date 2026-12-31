@@ -22,8 +22,21 @@ Read [KNOWN_LIMITATIONS.md](KNOWN_LIMITATIONS.md) before using savestates.
 
 ## Savestates and recovery
 
-- **TAS > Savestates...** opens the Savestates window. There are eight slots, kept in memory only: they are lost when you close the emulator. Savestates work only **within the same race and the same session**.
-- Turn on **View > Savestate files and memory** to show the file and memory options in that window. The slots share a storage budget of 4096 MiB by default, adjustable from 256 to 16384 MiB. Capturing and restoring temporarily need extra RAM on top of that.
+**Back up your Wii U saves first.** Older `.cemustate` files require the executable that created them. Keep that executable if you still need those files. A savestate includes game save data, so keep it private.
+
+1. Start an offline Time Trial with all graphic packs disabled. Open **TAS > Savestates...**, choose one of eight slots and press **F5** to capture.
+2. Press **F9** to restore. You can also try restoring a race from the course menu. After restarting Cemu, use the same executable, game region, update, DLC and settings. Enter the same Time Trial track, select the slot and press **F9**. The game stays paused. Press **F8** to step or **F7** to resume.
+3. To undo the last capture or clear, choose **Bring back previous**. This switches the slot back to its previous contents. Press **F9** to load it.
+
+### Storage and game saves
+
+- By default, Cemu writes each slot to the `savestates` folder about five seconds after the last capture. It keeps up to two files per slot, often around 300 MB each. Captures made during menu video playback stay in memory only.
+- Open **View > Savestate files and memory** and clear **Write every slot to disk** to turn off automatic disk storage. The separate memory budget defaults to 4096 MiB (256–16384 MiB). Capture and restore need additional RAM.
+- Rewinding alone leaves newer progress on disk intact. Recording a new ghost or switching to a different save from the current session can replace your game save. Cemu keeps backups under `mk8-save-backup` in your MLC folder.
+- If a slot from an earlier session contains a different save, the game uses a separate copy. Choose **Use this save...** only if you want to replace your current save with that copy.
+
+### Recovery
+
 - If a capture is refused, the slot keeps its previous content. Press F8 once, wait for the full pause, and try again.
 - If a restore fails after it started, resuming is blocked. Restart the game.
 - **Export slot to file** and **Import file into slot** use `.cemustate` files, which only work with the same build. Only import files you trust.
@@ -51,7 +64,7 @@ Projects are saved as `.tasproj` files, with an autosave every ten seconds. A pr
 
 ### Recording from game launch (experimental)
 
-A launch project starts recording when the game boots, so it can be replayed after restarting the emulator. It needs the European version with update v81, one Wii U GamePad as player 1, the **Single-core recompiler**, Vulkan, 100% speed and **no active graphic pack**, including the ghost library pack.
+A launch project starts recording when the game boots, so it can be replayed after restarting the emulator. It needs the European or US version with update v81, one Wii U GamePad as player 1, the **Single-core recompiler**, Vulkan, 100% speed and **no active graphic pack**, including the ghost library pack.
 
 1. With the game closed, open **TAS > TAS Project (record / replay)**, choose **Record from launch...**, pick a new project file, then start the game. Drive a solo Time Trial without a racing ghost.
 2. During the race, choose **Finish and save at next VSync**. The project stores the inputs and a snapshot of the race clock, kart position and speed.
@@ -63,7 +76,11 @@ Launch replays can still differ between runs. Check items yourself: they are not
 
 **View > MK8 telemetry (experimental)** shows read-only values for your kart. They update only when the game is fully paused; while it runs, the panel shows the last paused sample. Changing TAS inputs while paused does not update the values until you press F8. **Copy stats** copies everything shown.
 
-Supported game versions: **European v81** (recommended). European v64 and the US version with update v81 or without updates (v1) are also recognized but less tested. Other versions show as unsupported. Hover a value to see what it measures; values marked **raw** are internal game units.
+**European and US v81** offer the same telemetry tools. The US features are experimental. European v64 and US v1 offer basic telemetry only. Other versions show as unsupported. Hover over a value for details. **Raw** values use internal game units.
+
+- Press **F7** to pause, choose **Pin sample**, then press **F8** to compare steps. Use **Export CSV...** to save a selected range.
+- On **Trajectory**, compare a short prediction with later steps. Advance at least four consecutive moving samples. The preview disappears when the movement is too uncertain.
+- On **Course**, browse paused samples and select nearby objects to inspect coin holders, collision shapes, panels and estimated movement. Both views offer plan, elevation and isometric projections.
 
 | Value | Meaning |
 | --- | --- |

@@ -8,9 +8,9 @@
 
 The emulator may freeze, crash or fail while capturing or restoring a savestate, without warning. Back up your Wii U saves and do not rely on a single savestate for important progress. A refused restore does not mean that another attempt is safe.
 
-## 2. Savestates only work within one race (critical)
+## 2. Restoring outside the original race is experimental
 
-Capture and restore within the **same Mario Kart 8 race** and the **same emulator session**. Finishing the race, switching races or restarting the emulator makes earlier savestates unusable.
+We tested restoration from the course menu and after restarting Cemu on European v81. Use the same executable and game setup, then enter the same track after a restart. Restoring after setting a new personal best is still untested in game. Back up your save before trying it. Older `.cemustate` files require their original executable.
 
 ## 3. Mario Kart 8 only (scope)
 
@@ -34,9 +34,7 @@ Mario Kart 8 online features are disabled: no matchmaking, leaderboards or ghost
 
 ## 8. Check the installed update and DLC (compatibility)
 
-Recommended setup: the European version with **update v81** and the DLC installed. Telemetry is fully supported on European v81; European v64 and the US version with update v81 or without updates (v1) are also recognized but less tested, and other updates show telemetry as unsupported.
-
-The Time Trial ghost library works on European and US v81 only, and has been tested in game on European v81 only. Recording from launch works on European v81 only.
+We recommend European v81 with DLC. European and US v81 offer advanced telemetry, course and trajectory views, recording from launch and the Time Trial ghost library. On US v81 we tried advanced telemetry, course and trajectory views and a same-race restore in one Time Trial. Recording from launch, the ghost library and cross-session restoration still need in-game testing on US v81. Use the same region for capture and replay. European v64 and US v1 offer basic telemetry. Other updates are unsupported for telemetry.
 
 Check the installed update in the emulator's game list: the **Version** column shows it (for example v81), and the **DLC** column shows installed DLC. Use only copies of the game and its add-on content that you own.
 
@@ -46,4 +44,4 @@ If capturing a savestate fails while paused, read the message, press **F8** once
 
 ---
 
-**Checklist:** back up your saves; use a European or US Mario Kart 8 (EU v81 + DLC recommended), offline Time Trial, Vulkan on NVIDIA and no graphic packs; capture and restore before the finish line, in the same race and session. When reporting a problem, include the version, title ID, installed update, the exact error and how to reproduce it. Never include keys, game files or personal saves.
+**Checklist:** back up your saves; use a European or US Mario Kart 8 (EU v81 + DLC recommended), offline Time Trial, Vulkan on NVIDIA and no graphic packs; capture and restore before the finish line, in the same race. When reporting a problem, include the version, title ID, installed update, the exact error and how to reproduce it. Never include keys, game files or personal saves.
